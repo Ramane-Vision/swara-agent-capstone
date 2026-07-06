@@ -1,0 +1,182 @@
+[
+  {
+    "timestamp": "2026-07-06T06:00:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.27,
+    "height_ratio_sensor": 0.06
+  },
+  {
+    "timestamp": "2026-07-06T06:20:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.15,
+    "height_ratio_sensor": 0.12
+  },
+  {
+    "timestamp": "2026-07-06T06:40:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.31,
+    "height_ratio_sensor": 0.25
+  },
+  {
+    "timestamp": "2026-07-06T07:00:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.36,
+    "height_ratio_sensor": 0.08
+  },
+  {
+    "timestamp": "2026-07-06T07:20:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.2,
+    "height_ratio_sensor": 0.06
+  },
+  {
+    "timestamp": "2026-07-06T07:40:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.13,
+    "height_ratio_sensor": 0.2
+  },
+  {
+    "timestamp": "2026-07-06T08:00:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.06,
+    "height_ratio_sensor": 0.11
+  },
+  {
+    "timestamp": "2026-07-06T08:20:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.28,
+    "height_ratio_sensor": 0.21
+  },
+  {
+    "timestamp": "2026-07-06T08:40:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.13,
+    "height_ratio_sensor": 0.23
+  },
+  {
+    "timestamp": "2026-07-06T09:00:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.33,
+    "height_ratio_sensor": 0.05
+  },
+  {
+    "timestamp": "2026-07-06T09:20:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.33,
+    "height_ratio_sensor": 0.26
+  },
+  {
+    "timestamp": "2026-07-06T09:40:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.17,
+    "height_ratio_sensor": 0.1
+  },
+  {
+    "timestamp": "2026-07-06T10:00:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.84,
+    "height_ratio_sensor": 0.6
+  },
+  {
+    "timestamp": "2026-07-06T10:20:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.58,
+    "height_ratio_sensor": 0.53
+  },
+  {
+    "timestamp": "2026-07-06T10:40:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.8,
+    "height_ratio_sensor": 0.68
+  },
+  {
+    "timestamp": "2026-07-06T11:00:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.79,
+    "height_ratio_sensor": 0.72
+  },
+  {
+    "timestamp": "2026-07-06T11:20:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.71,
+    "height_ratio_sensor": 0.79
+  },
+  {
+    "timestamp": "2026-07-06T11:40:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.18,
+    "height_ratio_sensor": 0.22
+  },
+  {
+    "timestamp": "2026-07-06T12:00:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.34,
+    "height_ratio_sensor": 0.24
+  },
+  {
+    "timestamp": "2026-07-06T12:20:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.35,
+    "height_ratio_sensor": 0.22
+  },
+  {
+    "timestamp": "2026-07-06T12:40:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.3,
+    "height_ratio_sensor": 0.06
+  },
+  {
+    "timestamp": "2026-07-06T13:00:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.13,
+    "height_ratio_sensor": 0.14
+  },
+  {
+    "timestamp": "2026-07-06T13:20:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.08,
+    "height_ratio_sensor": 0.12
+  },
+  {
+    "timestamp": "2026-07-06T13:40:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.09,
+    "height_ratio_sensor": 0.13
+  },
+  {
+    "timestamp": "2026-07-06T14:00:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.27,
+    "height_ratio_sensor": 0.16
+  },
+  {
+    "timestamp": "2026-07-06T14:20:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.18,
+    "height_ratio_sensor": 0.11
+  },
+  {
+    "timestamp": "2026-07-06T14:40:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.14,
+    "height_ratio_sensor": 0.33
+  },
+  {
+    "timestamp": "2026-07-06T15:00:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.28,
+    "height_ratio_sensor": 0.23
+  },
+  {
+    "timestamp": "2026-07-06T15:20:00",
+    "location": "Titik A - Jembatan Wonokromo",
+    "coverage_camera": 0.11,
+    "height_ratio_sensor": 0.27
+  },
+  {
+    "timestamp": "2026-07-06T15:40:00",
+    "location": "Titik B - Kalimas Hulu",
+    "coverage_camera": 0.11,
+    "height_ratio_sensor": 0.16
+  }
+]
